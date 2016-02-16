@@ -1,0 +1,1 @@
+This is the repository for the master thesis "Capturing the circulating transcriptome of abdominal aortic aneurysms", where Thermo fisher taqMan array will be analysed for a biomarker of AAA. 
